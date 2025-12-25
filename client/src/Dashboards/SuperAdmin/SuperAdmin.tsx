@@ -5,6 +5,7 @@ const SuperAdmin = () =>{
         <>
         <h1>Super Admin Page</h1>
         <p>Welcome to Super admin dashboard</p>
+        <p>test commit</p>
         </>
     )
 }
