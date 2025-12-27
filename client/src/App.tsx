@@ -1,11 +1,11 @@
 import './App.css'
-import SuperAdmin from './Dashboards/SuperAdmin/SuperAdmin'
+import Login from './Auth/Login'
 
 function App() {
 
   return (
     <>
-     <SuperAdmin/>
+     <Login/>
     </>
   )
 }
